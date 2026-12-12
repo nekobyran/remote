@@ -96,4 +96,10 @@ export const scores = {
   motion('scan',[0,'translateY(-65px)',0],[5,'translateY(-65px)',0],[5.4,'translateY(-65px)',1],[8.8,'translateY(185px)',1],[9,'translateY(185px)',0],[15,'translateY(185px)',0]),
   enter('ocr',7.5,'translateX(-35px)'),draw('annotation',10.2,12.7),enter('title',.4),
  ],
+ touhuvore:[
+  motion('roster',[0,'scale(.9)',0],[2,'none',1],[4,'none',1],[5.5,'scale(.94)',0],[15,'scale(.94)',0]),
+  motion('selection',[0,'scale(1.1)',0],[1.6,'scale(1.1)',0],[3,'none',1],[4,'none',1],[5.5,'scale(.94)',0],[15,'scale(.94)',0]),
+  motion('moves',[0,'translateY(35px)',0],[4.4,'translateY(35px)',0],[6,'none',1],[8.4,'none',1],[10,'translateY(-30px)',0],[15,'translateY(-30px)',0]),
+  enter('duel',9.4,'scale(.7)'),enter('title',.3),
+ ],
 };

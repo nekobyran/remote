@@ -27,4 +27,4 @@ for (const [source, destination] of [['stories.css', '_nkbr/stories.css'], ['src
 await writeFile(join(stage, 'index.html'), homePage(projects));
 await writeFile(join(stage, '404.html'), notFoundPage());
 await writeFile(join(stage, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://nkbr.cc/</loc></url>${projects.map(project => `<url><loc>https://nkbr.cc/projects/${project.id}/</loc></url>`).join('')}</urlset>\n`);
-console.log(`Built homepage + ${projects.length} release pages; 13 local icons; original sponsor image.`);
+console.log(`Built homepage + ${projects.length} release pages; ${projects.length} local icons; original sponsor image.`);

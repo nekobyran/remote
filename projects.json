@@ -11,5 +11,6 @@
   {"id":"nekocommunity","name":"NekoCommunity","description":"社区交流、文件分享与云盘管理。","platforms":["Windows","Android","Web"],"repo":"neko-community","iconSource":"neko community/resource/remote_access/favicon.svg"},
   {"id":"skillcreator","name":"SkillCreator","description":"创建、编辑与整理 Agent 技能。","platforms":["Windows"],"repo":"skill-agentmd-creator","iconSource":"skill creator/project/skillcreator-site-static/favicon.svg","host":"skillcreator.nkbr.cc"},
   {"id":"flpiliplus","name":"FlPiliPlus","description":"视频浏览、播放与收藏的跨端客户端。","platforms":["Windows","Android"],"repo":"flpiliplus","iconSource":"flpiliplus/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"},
-  {"id":"kacha","name":"Kacha","description":"快捷截图、文字识别与画面批注。","platforms":["Windows"],"repo":"kacha","iconSource":"kacha/website/assets/app-icon.webp","host":"kacha.nkbr.cc"}
+  {"id":"kacha","name":"Kacha","description":"快捷截图、文字识别与画面批注。","platforms":["Windows"],"repo":"kacha","iconSource":"kacha/website/assets/app-icon.webp","host":"kacha.nkbr.cc"},
+  {"id":"touhuvore","name":"TouhuVore","description":"从 95 个角色版本中挑选搭档，查看招式，体验本地双人对战。","platforms":["Windows","Android ARM64"],"repo":"gamelauncher","iconSource":"nkbr-site/project/nkbr-site-web/assets/icons/touhuvore.svg","packageUrl":"https://mypikpak.com/s/VP8eGVFkh8o3gBLT-8G-EBGCo2","packageNote":"Windows 请下载 r16 的 7z 压缩包。Android ARM64 推荐原生 APK。文件名带 Wine 的 APK 运行 Windows r16 版，两款可同时安装。"}
 ]

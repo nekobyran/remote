@@ -159,11 +159,13 @@ export function releasePage(project) {
         <div class="release-heading-copy">
           <h1 id="release-title" class="release-title"><span data-shared-title data-reveal="title">${escapeHtml(project.name)}</span></h1>
           <p class="release-description" data-reveal data-detail-stage="1">${escapeHtml(project.description)}</p>
+          ${project.packageNote ? `<p class="release-description">${escapeHtml(project.packageNote)}</p>` : ''}
           <div class="release-platforms" data-reveal data-detail-stage="2">${tags(project.platforms)}</div>
         </div>
       </div>
       <div class="release-actions" data-reveal data-detail-stage="3">
-        <a class="button button-primary" href="${escapeHtml(repoUrl(project))}"><span>前往 GitHub 仓库</span>${github}</a>
+        ${project.packageUrl ? `<a class="button button-primary" href="${escapeHtml(project.packageUrl)}"><span>前往 PikPak 下载</span>${arrow}</a>
+        <a class="text-link" href="${escapeHtml(repoUrl(project))}"><span>构建源码</span>${github}</a>` : `<a class="button button-primary" href="${escapeHtml(repoUrl(project))}"><span>前往 GitHub 仓库</span>${github}</a>`}
         ${project.stableDownloadUrl ? `<a class="text-link" href="${escapeHtml(project.stableDownloadUrl)}"><span>下载最新正式版</span>${arrow}</a>` : ''}
         <a class="text-link" href="#story"><span>观看介绍</span>${arrow}</a>
       </div>

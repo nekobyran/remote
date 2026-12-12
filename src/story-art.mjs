@@ -102,6 +102,11 @@ export const art = {
   a('ocr',r(637,229,140,150,'glass',8)+t(658,267,'森林','headline')+t(658,306,'文字识别','small')+t(658,338,'示意','small')+p('M658 358h96','hair'))+
   a('annotation',p('M448 285C402 242 391 343 449 345C504 347 498 277 448 285M494 316Q560 296 596 322M581 308l15 14-19 5','bold-line'))+
   a('title',label(253,99,'框住，再说清楚','CAPTURE / RECOGNIZE / ANNOTATE')),
+ touhuvore: a('roster',r(205,173,550,240,'paper',12)+Array.from({length:12},(_,i)=>r(225+(i%6)*86,194+Math.floor(i/6)*96,67,74,'tint',8)+c(258+(i%6)*86,231+Math.floor(i/6)*96,12,'accent')).join('')+t(480,155,'95 个角色版本','small center'))+
+  a('selection',r(221,190,75,82,'line',10)+r(651,286,75,82,'bold-line',10))+
+  a('moves',r(325,206,310,190,'glass',12)+t(480,248,'查看招式','headline center')+p('M367 291h98m-98 30h150m-150 30h125','line')+c(561,311,22,'accent'))+
+  a('duel',p('M222 330L354 216L421 283L322 389Z','tint')+p('M738 330L606 216L539 283L638 389Z','glass')+c(480,302,48,'line')+p('M451 302h58M480 273v58','bold-line')+t(480,405,'双人对战','headline center'))+
+  a('title',t(480,100,'选择，准备，对战','display center')+t(480,472,'WINDOWS · ANDROID ARM64','micro center')),
 };
 
 function textConfig(x,y,title){return t(x,y,title,'small')+lines(x,y+17,82,1);}

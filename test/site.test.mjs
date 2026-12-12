@@ -10,7 +10,7 @@ import { art } from '../src/story-art.mjs';
 const root = new URL('../', import.meta.url);
 const projects = JSON.parse(await readFile(new URL('projects.json', root), 'utf8'));
 const read = path => readFile(new URL(path, root), 'utf8');
-const wanted = ['codexmax','androiddesktop','flutterdesign','gamelauncher','flacgn','flclashplus','ainavol','lanzouplus','androidsimulator','nekocommunity','skillcreator','flpiliplus','kacha'];
+const wanted = ['codexmax','androiddesktop','flutterdesign','gamelauncher','flacgn','flclashplus','ainavol','lanzouplus','androidsimulator','nekocommunity','skillcreator','flpiliplus','kacha','touhuvore'];
 
 test('homepage contains exactly the thirteen requested projects in image order', async () => {
   assert.deepEqual(projects.map(project => project.id), wanted);
@@ -35,7 +35,7 @@ test('all project pages retain theme, repository CTAs, and only Plus has stable 
     assert.doesNotMatch(html, /id="downloads"|download-card|选择下载|GitHub 下载|尚未发布安装包|releases\/download\//);
     assert.ok(html.includes('/_nkbr/stories.js'));
   }
-  assert.equal((await readdir(new URL('.stage/projects/', root))).length, 13);
+  assert.equal((await readdir(new URL('.stage/projects/', root))).length, 14);
   assert.deepEqual(await readFile(new URL('.stage/_nkbr/sponsor.jpg', root)), await readFile(new URL('assets/sponsor.jpg', root)));
 });
 
@@ -94,7 +94,7 @@ test('root page rejects writes; HEAD has no body; old public Flanime URL migrate
 
 test('thirteen films have distinct scenes and every motion track has a real actor', async () => {
   assert.deepEqual(Object.keys(stories), wanted);
-  assert.equal(new Set(Object.values(art)).size,13);
+  assert.equal(new Set(Object.values(art)).size,14);
   for (const id of wanted) {
     assert.equal(stories[id].chapters.length,3);
     const html = await read(`.stage/projects/${id}/index.html`);

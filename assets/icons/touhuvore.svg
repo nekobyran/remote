@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="touhuvore 抽象图标">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f6e9"/><stop offset="1" stop-color="#9ccdb3"/></linearGradient><linearGradient id="mark" x2="1" y2="1"><stop stop-color="#f9fff9"/><stop offset="1" stop-color="#b4dfc8"/></linearGradient></defs>
+ <rect x="8" y="8" width="240" height="240" rx="60" fill="url(#bg)"/>
+ <circle cx="128" cy="128" r="82" fill="none" stroke="#376d59" stroke-opacity=".45" stroke-width="3"/>
+ <path d="M39 128 102 70l35 34-48 58z" fill="url(#mark)" stroke="#376d59" stroke-width="4" stroke-linejoin="round"/>
+ <path d="m217 128-63 58-35-34 48-58z" fill="#518c72" stroke="#376d59" stroke-width="4" stroke-linejoin="round"/>
+ <circle cx="128" cy="128" r="18" fill="#effcf0" stroke="#376d59" stroke-width="4"/>
+ <path d="M128 118v20m-10-10h20" stroke="#376d59" stroke-width="3" stroke-linecap="round"/>
+</svg>
